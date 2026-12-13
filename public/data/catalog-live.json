@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-06T01:43:12.880Z",
+  "updatedAt": "2026-12-13T13:29:19.884Z",
   "activeSeason": {
     "schema": 1,
     "id": "sprite-season-current",
     "label": "Current Sprite Season",
     "startedAt": "2026-07-16T00:00:00.000Z"
   },
-  "indexedCount": 414,
-  "releasedCount": 372,
+  "indexedCount": 415,
+  "releasedCount": 373,
   "sprites": [
     {
       "id": "sprite-8-bit-sprite",
@@ -5770,6 +5770,25 @@
       "rarity": "special",
       "released": true,
       "image": "https://raw.githubusercontent.com/tjcorp420/emx-fortnite-sprite-tracker/main/public/sprites/sprite-infinite-burdee-sprite.webp",
+      "imageStatus": "verified",
+      "description": "",
+      "stats": [],
+      "abilities": [],
+      "effects": [],
+      "acquisition": "",
+      "spawnInfo": "",
+      "releaseDate": "",
+      "dataStatus": "live-release",
+      "seasonId": "sprite-season-current"
+    },
+    {
+      "id": "sprite-infinite-burdie-sprite",
+      "name": "Infinite Burdie Sprite",
+      "type": "Infinite Burdie",
+      "variant": "Base",
+      "rarity": "special",
+      "released": true,
+      "image": "https://raw.githubusercontent.com/tjcorp420/emx-fortnite-sprite-tracker/main/public/sprites/sprite-infinite-burdie-sprite.webp",
       "imageStatus": "verified",
       "description": "",
       "stats": [],
